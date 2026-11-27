@@ -48,9 +48,9 @@ export default function QuizForm() {
         console.log("Frontend subject:", subject);
         console.log("MongoDB subject:", formattedSubject);
 
-        const url = https://basic-quiz-application.onrender.com/api/quiz/${encodeURIComponent(
-          formattedSubject
-        )}`;
+        const url = `https://basic-quiz-application.onrender.com/api/quiz/${encodeURIComponent(
+  formattedSubject
+)}`;
 
         console.log("Request URL:", url);
 
